@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+pyarrow
+s3fs
+joblib
+fastapi
+uvicorn
+boto3
+selenium
